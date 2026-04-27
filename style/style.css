@@ -1,5 +1,21 @@
-body{
-    margin: 0;
-    padding: 0;
+main{
+    display: flex;
+    align-items: center;
+}
+.carousel{
+    margin: 30px;
+    display: flex;
+    border: 2px solid black;
+    height: 600px;
+    width: 800px;
 }
 
+.img{
+    visibility: hidden;
+    width: 0px;
+}
+
+.visible{
+    visibility: visible;
+    width: 100%;
+}
